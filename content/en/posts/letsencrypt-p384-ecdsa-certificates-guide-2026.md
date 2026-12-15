@@ -2,7 +2,7 @@
 date: 2026-12-15T15:00:00-03:00
 draft: true
 title: "How to Get P-384 (ECDSA) Certificates from Let's Encrypt [2026]: Certbot, Caddy, Traefik, nginx, acme.sh and Kubernetes"
-description: "Complete guide to migrating your Let's Encrypt ECDSA certificates from P-256 to P-384 in 2026: exact settings for Certbot, Caddy, Traefik, nginx, acme.sh, cert-manager, plus renewal pitfalls."
+description: "Complete guide to migrating Let's Encrypt certificates to ECDSA P-384: exact settings for Certbot, Caddy, Traefik, nginx, acme.sh and cert-manager, plus renewal pitfalls."
 featured_image: ""
 categories:
   - article
